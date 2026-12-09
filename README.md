@@ -1,3 +1,15 @@
+# **************************************************************************** #
+#                                                                              #
+#                                                         :::      ::::::::    #
+#    README.md                                          :+:      :+:    :+:    #
+#                                                     +:+ +:+         +:+      #
+#    By: nbigot <nbigot@learner.42.tech>            +#+  +:+       +#+         #
+#                                                 +#+#+#+#+#+   +#+            #
+#    Created: 2026/12/09 07:05:11 by nbigot            #+#    #+#              #
+#    Updated: 2026/12/09 07:05:13 by nbigot           ###   ########.fr        #
+#                                                                              #
+# **************************************************************************** #
+
 # Ressources
 
 Collection perso de sites/outils/docs trouvés au fil de l'eau (42, dev, C, Python, système...).
@@ -69,6 +81,7 @@ Collection perso de sites/outils/docs trouvés au fil de l'eau (42, dev, C, Pyth
 ## Linux
 
 - [Administration Linux](https://linux.goffinet.org/) - intro a linux et shell
+- [Les sortie standard](https://wiki.bodaine.fr/astuces/maitriser-redirections-sorties-standard-erreur-linux/) - Explication des redirections des sorties standard et d'erreur
 
 ## AI
 
