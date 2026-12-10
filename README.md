@@ -6,8 +6,8 @@
 
 ## Python
 
-- Decorateur
-- Polymorphisme
+- [Decorateur](https://github.com/nicolasbgt-cell/Source/tree/main/Python/decorateurs)
+- [Polymorphisme](https://github.com/nicolasbgt-cell/Source/tree/main/Python/polymorphisme)
 
 ## Rust
 
@@ -15,4 +15,4 @@
 
 ## Source
 
-- Liste des sites a consulter
+- [Liste des sites a consulter](https://github.com/nicolasbgt-cell/Source/tree/main/Source)
